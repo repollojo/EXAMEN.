@@ -236,9 +236,19 @@ Vanessa Beecroft trabaja con cuerpos femeninos presentados de manera repetitiva,
 
 # Diagrama de Flujo
 
+<img width="3925" height="8192" alt="Untitled diagram-2026-06-26-044145" src="https://github.com/user-attachments/assets/c4a6b80b-98b2-4121-945e-ed5d4078ecb7" />
 
 
-<img width="7210" height="8192" alt="Untitled diagram-2026-06-26-042130" src="https://github.com/user-attachments/assets/19be10a1-da20-4899-b3b3-5f19e1776657" />
+MÁS CÁLIDAD
+[diagrama examen.pdf](https://github.com/user-attachments/files/29367274/diagrama.examen.pdf)
+
+
+
+
+
+
+
+
 
 
 
